@@ -63,6 +63,12 @@ Desenvolvedor Full Stack — Tecnologia e Inovação (atuação voluntária, 202
 </tr>
 </table>
 
+<div align="center">
+
+[![DiversificaDev](https://img.shields.io/badge/DiversificaDev-Quem%20somos-2F6BFF?style=flat-square)](https://diversifica.dev/quem-somos/)
+
+</div>
+
 ---
 
 ## Projet mis en avant · Featured project · Projeto em destaque

@@ -2,6 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:12315C,45:2F6BFF,100:6A4CFF&height=210&section=header&text=Alexandre%20Sequeira&fontSize=48&fontAlignY=32&fontColor=ffffff&desc=D%C3%A9veloppeur%20web%20%C2%B7%20Web%20developer%20%C2%B7%20Desenvolvedor%20web&descAlignY=56&descSize=18" width="100%" alt="Alexandre Sequeira, développeur web" />
 
+**Alexandre Sequeira — Web Developer | Technology & Innovation at DiversificaDev**
+
 <img src="https://readme-typing-svg.herokuapp.com?font=Segoe+UI&weight=600&size=24&duration=2600&pause=800&color=2F6BFF&center=true&vCenter=true&width=720&height=50&lines=Ouvert+aux+opportunit%C3%A9s;Open+to+opportunities;Aberto+a+oportunidades" alt="Ouvert aux opportunités" />
 
 <br/>
@@ -9,6 +11,8 @@
 <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
 <img src="https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white" alt="Symfony" />
 <img src="https://img.shields.io/badge/API%20Platform-38BDF8?style=for-the-badge&logo=fastapi&logoColor=white" alt="API Platform" />
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
+<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
 <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
 <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js" />
 <img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" alt="Svelte" />
@@ -24,6 +28,117 @@
 </div>
 
 <br/>
+
+## DiversificaDev
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🇫🇷 Français
+
+**Technologie et innovation chez DiversificaDev.**
+
+Développeur Full Stack — Technologie et Innovation (bénévole, 2022 – aujourd'hui). Contribution au développement de plateformes numériques, à l'architecture, à l'UX/UI et à des projets d'impact social : **Afeto em Rede** (accueil et perspectives santé France–Brésil) et **DiversificaData** (visualisation interactive d'indicateurs).
+
+</td>
+<td width="33%" valign="top">
+
+### 🇬🇧 English
+
+**Technology and innovation at DiversificaDev.**
+
+Full Stack Developer — Technology and Innovation (volunteer, 2022 – present). Contributing to digital platforms, system architecture, UX/UI, and social impact projects: **Afeto em Rede** (support flows & France–Brazil health perspectives) and **DiversificaData** (interactive indicators & visual innovation).
+
+</td>
+<td width="33%" valign="top">
+
+### 🇧🇷 Português
+
+**Tecnologia e inovação na DiversificaDev.**
+
+Desenvolvedor Full Stack — Tecnologia e Inovação (atuação voluntária, 2022 – atualmente). Contribuição no desenvolvimento de plataformas digitais, arquitetura, UX/UI e projetos de impacto social: **Afeto em Rede** (acolhimento e perspectivas França–Brasil em saúde) e **DiversificaData** (inovação visual e apresentação interativa de indicadores).
+
+</td>
+</tr>
+</table>
+
+---
+
+## Projet mis en avant · Featured project · Projeto em destaque
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Toolbox-2F6BFF?style=for-the-badge" alt="Toolbox" />
+<img src="https://img.shields.io/badge/NestJS%2012-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS 12" />
+<img src="https://img.shields.io/badge/Angular%2022-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular 22" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+
+</div>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### Français
+
+**[Toolbox](https://toolbox.alseqdev.cloud/)** est un catalogue d'outils open source auto-hébergés (CRM, automatisation, assistant IA, facturation, visio, wiki, coffre-fort…) présentés, documentés et déployables en démo à la demande.
+
+Un administrateur lance une instance jetable en un clic via Docker / Dokploy, la partage, puis elle expire automatiquement au bout de 24 h sans laisser de trace. Chaque outil est défini dans son propre dossier, sans toucher au code.
+
+</td>
+<td width="33%" valign="top">
+
+### English
+
+**[Toolbox](https://toolbox.alseqdev.cloud/)** is a catalog of self-hosted open-source tools (CRM, automation, AI assistant, billing, video calls, wiki, vault…) presented, documented, and deployed as on-demand demos.
+
+An admin launches a disposable instance in one click via Docker / Dokploy, shares it, and it automatically expires after 24 hours without leaving traces. Each tool lives in its own folder with no backend or frontend code changes.
+
+</td>
+<td width="33%" valign="top">
+
+### Português
+
+**[Toolbox](https://toolbox.alseqdev.cloud/)** é um catálogo de ferramentas open source auto-hospedadas (CRM, automação, assistente de IA, faturamento, videoconferência, wiki, cofre…) apresentadas, documentadas e implantadas em demonstração sob demanda.
+
+Um administrador inicia uma instância descartável em um clique via Docker / Dokploy, compartilha e ela expira automaticamente após 24 h sem deixar rastros. Cada ferramenta fica em sua própria pasta, sem alterar o código.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" align="center">
+<img src="assets/toolbox/crm-dashboard.webp" alt="Toolbox — CRM" width="100%" /><br/>
+<sub>CRM</sub>
+</td>
+<td width="50%" align="center">
+<img src="assets/toolbox/automatisation-workflow.webp" alt="Toolbox — Automatisation" width="100%" /><br/>
+<sub>Automatisation / Automation</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<img src="assets/toolbox/assistant-chat.png" alt="Toolbox — Assistant IA" width="100%" /><br/>
+<sub>Assistant IA / AI Assistant</sub>
+</td>
+<td width="50%" align="center">
+<img src="assets/toolbox/facturation-dashboard.webp" alt="Toolbox — Facturation" width="100%" /><br/>
+<sub>Facturation / Billing</sub>
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+[![Voir Toolbox](https://img.shields.io/badge/Voir%20Toolbox-2F6BFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://toolbox.alseqdev.cloud/)
+
+</div>
+
+---
 
 ## Projet en cours
 
@@ -92,7 +207,7 @@ A conta gratuita percorre as vagas. A assinatura mensal, pelo Mercado Pago, abre
 
 <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
 <img src="https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white" alt="Symfony" />
-<img src="https://img.shields.io/badge/API%20Platform-38BDF8?style=for-the-badge" alt="API Platform" />
+<img src="https://img.shields.io/badge/API%20Platform-38BDF8?style=for-the-badge&logo=fastapi&logoColor=white" alt="API Platform" />
 <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe" />
 <img src="https://img.shields.io/badge/AWS%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="AWS S3" />
 
@@ -180,7 +295,7 @@ Envio de e-mails com registro no MongoDB.
 
 <img src="https://img.shields.io/badge/Symfony%208-000000?style=flat-square&logo=symfony&logoColor=white" alt="Symfony 8" />
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-<img src="https://img.shields.io/badge/PHPUnit-777BB4?style=flat-square" alt="PHPUnit" />
+<img src="https://img.shields.io/badge/PHPUnit-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHPUnit" />
 
 </td>
 <td width="50%" valign="top">
